@@ -1,0 +1,68 @@
+= 🩺 Sistema de Gestión de Citas Médicas =
+
+Este es un sistema de consola desarrollado en '''Java''', diseñado para administrar citas en un consultorio médico.  
+Permite gestionar doctores, pacientes y citas, con control de acceso para administradores.  
+La información se guarda de forma persistente en archivos '''JSON'''.
+
+----
+
+== ✨ Características ==
+
+* '''Gestión de Doctores:''' Alta y listado de doctores con su especialidad.
+* '''Gestión de Pacientes:''' Registro y listado de pacientes del consultorio.
+* '''Gestión de Citas:''' Creación de citas asignando doctor, paciente, fecha, hora y motivo.
+* '''Persistencia de Datos:''' Toda la información se guarda en archivos <code>.json</code> dentro de la carpeta <code>db</code>.
+* '''Control de Acceso:''' Sistema de login para administradores con usuario y contraseña.
+
+----
+
+== ⚙️ Instalación ==
+
+Este sistema se distribuye como un archivo ejecutable <code>.jar</code>, lo que permite una instalación rápida y sin complicaciones.  
+No necesitas compilar el código fuente: simplemente descarga, ejecuta y comienza a usarlo.
+
+----
+
+== 💻 Requisito Único ==
+
+Para ejecutar el programa, necesitas tener instalado '''Java Runtime Environment (JRE)''' versión '''8 o superior'''.
+
+Puedes verificar tu versión de Java ejecutando:
+
+<pre>
+java -version
+</pre>
+
+=== ▶️ Ejecuta el programa ===
+
+Abre una terminal, navega hasta la carpeta donde se encuentra el archivo <code>.jar</code> y ejecuta:
+
+<pre>
+java -jar Citas.jar
+</pre>
+
+----
+
+== 📖 Uso del Programa ==
+
+=== 🔑 Inicio de Sesión ===
+
+En la primera ejecución, utiliza las credenciales por defecto:
+
+* '''Usuario:''' <code>admin</code>  
+* '''Contraseña:''' <code>1234</code>
+
+=== 🧭 Menú Principal ===
+
+# '''Dar de alta un Doctor:''' Registra un nuevo profesional médico.  
+# '''Dar de alta un Paciente:''' Registra un nuevo paciente.  
+# '''Crear una Cita:''' Agenda una cita entre un doctor y un paciente existentes.  
+# '''Ver todas las Citas:''' Listado detallado de todas las citas, ordenadas por fecha.  
+# '''Salir:''' Finaliza la ejecución del programa.  
+
+----
+
+== 👨‍💻 Créditos ==
+
+Este proyecto fue creado por:  
+'''Yaret Velazquez'''
