@@ -6,7 +6,7 @@ La información se guarda de forma persistente en archivos '''JSON'''.
 
 ----
 
-== ✨ Características ==
+==  Características ==
 
 * '''Gestión de Doctores:''' Alta y listado de doctores con su especialidad.
 * '''Gestión de Pacientes:''' Registro y listado de pacientes del consultorio.
@@ -16,14 +16,14 @@ La información se guarda de forma persistente en archivos '''JSON'''.
 
 ----
 
-== ⚙️ Instalación ==
+== Instalación ==
 
 Este sistema se distribuye como un archivo ejecutable <code>.jar</code>, lo que permite una instalación rápida y sin complicaciones.  
 No necesitas compilar el código fuente: simplemente descarga, ejecuta y comienza a usarlo.
 
 ----
 
-== 💻 Requisito Único ==
+== Requisito Único ==
 
 Para ejecutar el programa, necesitas tener instalado '''Java Runtime Environment (JRE)''' versión '''8 o superior'''.
 
@@ -33,7 +33,7 @@ Puedes verificar tu versión de Java ejecutando:
 java -version
 </pre>
 
-=== ▶️ Ejecuta el programa ===
+=== Ejecuta el programa ===
 
 Abre una terminal, navega hasta la carpeta donde se encuentra el archivo <code>.jar</code> y ejecuta:
 
@@ -43,16 +43,16 @@ java -jar Citas.jar
 
 ----
 
-== 📖 Uso del Programa ==
+== Uso del Programa ==
 
-=== 🔑 Inicio de Sesión ===
+=== Inicio de Sesión ===
 
 En la primera ejecución, utiliza las credenciales por defecto:
 
 * '''Usuario:''' <code>admin</code>  
 * '''Contraseña:''' <code>1234</code>
 
-=== 🧭 Menú Principal ===
+=== Menú Principal ===
 
 # '''Dar de alta un Doctor:''' Registra un nuevo profesional médico.  
 # '''Dar de alta un Paciente:''' Registra un nuevo paciente.  
@@ -62,7 +62,7 @@ En la primera ejecución, utiliza las credenciales por defecto:
 
 ----
 
-== 👨‍💻 Créditos ==
+== Créditos ==
 
 Este proyecto fue creado por:  
 '''Yaret Velazquez'''
